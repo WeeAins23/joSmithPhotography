@@ -1,9 +1,10 @@
 /********* TEMPLATE FOR EVERY PAGE **********/
-
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: hidden;
 }
 
 /* applies to the main body of the pages */
@@ -24,7 +25,7 @@ header{
     justify-content: space-evenly;
     position: relative;
     font-family: Arial, Helvetica, sans-serif;
-    height: 90px;
+    height: 75px;
 }
 
 /* container for the social media links in the header */
@@ -181,6 +182,7 @@ footer{
     width: 100%;
     background-color: #fffafa;
     position: absolute;
+    height: 50px;
 }
 
 /* container for the logo and social media links at left hand side of footer */
@@ -189,7 +191,6 @@ footer{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 30%;
 }
 
 /* container for the logo in the footer */
@@ -197,12 +198,15 @@ footer{
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
 }
 
 /* directly towards the image element in the logo container */
 .logo-footer img{
-    width: 70%;
+    width: 60%;
+}
+
+.socials-footer{
+    margin-left: 200px;
 }
 
 /* the list of social media in footer */
@@ -219,7 +223,7 @@ footer{
 .links-copyright-footer{
     display: flex;
     flex-direction: column;
-    width: 70%;
+    width: 20%;
 }
 
 /* the list of links in the footer */
@@ -478,7 +482,6 @@ input[type=text], input[type=email], input[type=tel], textarea {
 
 /********* DESKTOP DIMENSIONS **********/
 @media only screen and (min-width: 991px){
-
     /* to hide the hamburger menu on desktop */
     .hamburger-menu, #hamburger-menu{
         display: none;
@@ -535,7 +538,7 @@ input[type=text], input[type=email], input[type=tel], textarea {
 
     /* directly towards the image element in the logo container */
     .logo-footer img{
-        width: 30%;
+        width: 60%;
     }
 
     .logo-socials-footer{
