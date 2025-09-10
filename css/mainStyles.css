@@ -4,6 +4,9 @@
     padding: 0;
     box-sizing: border-box;
     overflow-x: hidden;
+}
+
+li {
     overflow-y: hidden;
 }
 
@@ -13,6 +16,14 @@ body{
     color: black;
     font-family: Arial, Helvetica, sans-serif;
     width: 100%;
+}
+
+p{
+    font-family: "rubik";
+}
+
+h1{
+    font-family: "DM serif text";
 }
 
 /* main container for the header */
@@ -140,7 +151,6 @@ header .logo-header img{
 .hamburger-menu ul li a .active-mob{
     background-color:#fffafa;
     color: black;
-
 }
 
 /* hover over menu items */
@@ -191,6 +201,7 @@ footer{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    overflow-y: hidden;
 }
 
 /* container for the logo in the footer */
@@ -202,11 +213,8 @@ footer{
 
 /* directly towards the image element in the logo container */
 .logo-footer img{
-    width: 60%;
-}
-
-.socials-footer{
-    margin-left: 200px;
+    max-height: 30%;
+    max-width: 30%;
 }
 
 /* the list of social media in footer */
@@ -217,6 +225,7 @@ footer{
     justify-content: center;
     list-style: none;
     justify-content: space-evenly;
+    overflow-y: hidden;
 }
 
 /* container for the links and copyright to the right of the footer */
@@ -224,29 +233,6 @@ footer{
     display: flex;
     flex-direction: column;
     width: 20%;
-}
-
-/* the list of links in the footer */
-.links-footer ul{
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-}
-
-.links-footer li{
-    margin: 0 0 2px 12px;
-}
-
-/* for each anchor in the list of links in the footer */
-.links-footer ul li a{
-    color: #d6ad9a;
-    list-style: none;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    font-size: 50%;
-    text-decoration: none;
 }
 
 /* copyright in the footer */
@@ -260,12 +246,96 @@ footer{
     padding: 10px;
 }
 
-.links-footer {
-    display: flex;
-    flex-direction:  column;
+
+/********* INDEX PAGE *********/
+
+.banner{
+    background-image: url(../media/banner.jpg);
+    height: 700px;
     width: 100%;
+    background-size: cover;
+    background-position: bottom;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
+.about{
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.about-card{
+    border-radius: 10px;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    margin: 20px;
+    flex-direction: row;
+    background-color: #d6ad9a;
+    opacity: 50%;
+}
+
+.about-text{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: 20px;
+}
+
+.about-image{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    place-items: center; /*centers the image*/
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-photo{
+    width: 300px;
+    height: 300px;
+    object-fit: cover; /*This is so the image doesn't stretch*/
+    padding: 10px;
+}
+
+.about-card h1{
+    margin-bottom: 50px;
+}
+
+.home-links{
+    width: 100%;
+    height: 300px;
+    border: 2px solid #d6ad9a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.links-card{
+    width: 50%;
+    border: solid 2px black;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.link-images{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
 
 /********* CONTACT PAGE **********/
 .contact{
@@ -509,15 +579,27 @@ input[type=text], input[type=email], input[type=tel], textarea {
 
     /* what happens when hovering over a nav link */
     #menu a:hover{
-        background-color: #ddcdc6;
+        background-color: #d6ad9a;
         color: black;
+         /* applies a smooth edge to the text box */
+         -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,1) 85%, rgba(0,0,0,0) 100%);
+         -webkit-mask-repeat: no-repeat;
+         -webkit-mask-position: center;
+         -webkit-mask-size: cover;
+
+         mask-image: radial-gradient(circle, rgba(0,0,0,1) 85%, rgba(0,0,0,0) 100%);
+         mask-repeat: no-repeat;
+         mask-position: center;
+         mask-size: cover;
     }
 
     /* highlights the current page in the nav bar */
     #menu .active{
-        background-color: #ddcdc6;
+        background: url(/media/paint.png);
         color: black;
-        padding: 50px 5px 50px 5px;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
     }
 
 
