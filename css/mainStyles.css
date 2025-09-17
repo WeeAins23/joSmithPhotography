@@ -179,6 +179,8 @@ main{
     background-color: #ddcdc6;
     position: relative; /*this ensures the main body of text overlaps anything else on the page*/
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
     min-height: 100vh;
     width: 100%;
@@ -477,15 +479,78 @@ input[type=text], input[type=email], input[type=tel], textarea {
     resize: vertical 
   }
   
-  /* the submit button for the contact form */
-  button[type=submit] {
+/* the submit button for the contact form */
+button[type=submit] {
     background-color: black;
     color: white;
     padding: 12px 20px;
     border: none;
     border-radius: 4px;
     cursor: pointer;
-  }
+}
+
+
+/********* GALLERY PAGE *********/
+.gallery-links{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.gallery-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+.gallery-header h1{
+    color: #bf5f32;
+    font-size: 5rem;
+}
+
+.gallery-header h1:hover{
+    color: #914c2c;
+    cursor: auto;
+    user-select: none;
+}
+
+.gallery-link-images{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    padding: 20px;
+}
+
+.gallery-link-button{
+    background-color:#d6ad9a;
+    padding: 10px;
+    width: 100px;
+    font-family: "rubik";
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: #914c2c 0 4px 12px 0;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease; /*for the hover*/
+}
+
+.gallery-link-button:hover{
+    background-color: #bf5f32;
+    color: white;
+    cursor: pointer;
+}
+
+
+.gallery-link-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 
 /* CONFIRMATION PAGE */
