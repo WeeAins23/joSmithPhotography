@@ -63,7 +63,58 @@
     </header>
     
     <main>
-        
+
+        <div class="contact-header">
+            <h1>CONTACT US</h1>
+        </div>
+        <!-- container for the contact page -->
+        <div class="contact">
+            <!-- container for the map -->
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2204.158949593446!2d-2.867131923073228!3d56.46502267335611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48865e96e548488d%3A0x652981c5a1436741!2s987%20Brook%20St%2C%20Broughty%20Ferry%2C%20Dundee%20DD5%202EA!5e0!3m2!1sen!2suk!4v1758369491137!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="details">
+                    <div class="address">
+                        <p>Jo Smith Photography<br>
+                            987 Brook Street<br>
+                            Dundee<br>
+                            DD5 2EA</p>
+                    </div>
+                    <div class="contact-details">
+                        <ul>
+                            <li>
+                                <a href="mailto:dignans-catering@gmail.com">
+                                    <i class="fa-solid fa-envelope"></i></a>
+                                    <p>digans-catering@gmail.com</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="enquiries">
+                <h3>Enquiries</h3>
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="return validateForm()">
+                        <label for="name">Name</label><br>
+                        <span id="nameError" class="error"></span><br>
+                        <input type="text" id="name" name="name" placeholder="Enter your name"><br>
+                        
+                        <label for="email">Email</label><br>
+                        <span id="emailError" class="error"></span><br>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address"><br>
+                        
+                        <label for="phone">Phone Number</label><br>
+                        <span id="phoneError" class="error"></span><br>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"><br>
+                
+                        <label for="message">Message</label><br>
+                        <span id="messageError" class="error"></span><br>
+                        <textarea id="message" name="message" placeholder="Enter a message"></textarea><br><br>
+                
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
 
     </main>
 
