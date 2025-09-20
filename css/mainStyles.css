@@ -522,6 +522,23 @@ button[type=submit] {
     padding: 20px;
 }
 
+.gallery-link-image{
+    height: 350px;
+    overflow: hidden;
+}
+
+.gallery-link-image img {
+  transition: transform .5s ease;
+}
+
+.gallery-link-image:hover img {
+  transform: scale(1.5);
+}
+
+.gallery-link-image:hover{
+    cursor: pointer;
+}
+
 .gallery-link-button{
     background-color:#d6ad9a;
     padding: 10px;
