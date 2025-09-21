@@ -180,6 +180,7 @@ main{
     background-color: #ddcdc6;
     position: relative; /*this ensures the main body of text overlaps anything else on the page*/
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
@@ -393,13 +394,15 @@ footer{
 /********* CONTACT PAGE **********/
 .contact-header{
     padding: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 .contact{
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
+    flex-direction: row;
 }
 
 .map{
@@ -409,10 +412,20 @@ footer{
     flex-direction: column;
 }
 
+.details{
+    padding: 20px;
+}
+
 .enquiries{
     display: flex;
     align-items: center;
     justify-content: center;
+    height: max-content;
+    overflow: hidden;
+}
+
+.fa-envelope{
+    color:#914c2c;
 }
 
 /********* GALLERY PAGE *********/
@@ -483,61 +496,12 @@ footer{
     cursor: pointer;
 }
 
-
 .gallery-link-text{
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-
-/* CONFIRMATION PAGE */
-.formConfirmation{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    width: 100%;
-}
-
-.messageToUser{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-
-.usersDetails{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-
-#storedUsername{
-    font-size: 1.2em;
-}
-
-.border{
-    background-color: black;
-    padding: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 70%;
-}
-
-.border a{
-    color:#F2CC8F;
-}
-
-.feedback-container{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    margin-top: 30px;
-}
 
 /********* TABLET DIMENSIONS **********/
 @media only screen and (min-width: 767px){
@@ -578,15 +542,6 @@ footer{
         top: 89px;
     }
 
-    /* the top image on the index page */
-    .top-image{
-        height: 250px;
-    }
-
-    .home-links{
-        display: flex;
-        flex-direction: row;
-    }
 }
 
 /********* DESKTOP DIMENSIONS **********/
