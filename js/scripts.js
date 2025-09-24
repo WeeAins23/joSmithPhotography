@@ -1,7 +1,7 @@
 // Blog header (News Ticker) //
 
 // selects all of the blog-single classes
-const blogSingleAll = document.querySelectorAll(".blog-updates .blog-single");
+var blogSingleAll = document.querySelectorAll(".blog-updates .blog-single");
 
 // variable for current active blog showing
 let currentActive = 0;
@@ -11,14 +11,14 @@ let totalBlog = blogSingleAll.length;
 let duration = 3000;
 
 // this is so the previous active tag doesn't remain once the next one changes and doesn't try to display on top of each other
-const removeAllActive = () => {
+var removeAllActive = () => {
     blogSingleAll  .forEach((n) => {
         n.classList.remove("active");
     });
 }
 
 // function to change blog to current active aka the first blog-single and then work it's way through by adding 1
-const changeBlog = () => {
+var changeBlog = () => {
     if(currentActive >= totalBlog - 1){
         currentActive = 0;
     } else {
