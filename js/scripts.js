@@ -1,32 +1,64 @@
-// Blog header (News Ticker) //
+// HAMBURGER MENU
+  // Wait for the page to load
+  document.addEventListener('DOMContentLoaded', () => {
 
-// selects all of the blog-single classes
-var blogSingleAll = document.querySelectorAll(".blog-updates .blog-single");
+    // Get the hamburger icon element by its ID
+    const hamburger = document.getElementById('hamburger-menu');
 
-// variable for current active blog showing
-let currentActive = 0;
-// variable for total of blog-single classes
-let totalBlog = blogSingleAll.length;
-// variable to set the duration for each active class to 3000ms aka 3 seconds
-let duration = 3000;
+    // Get the menu element by its ID
+    const menu = document.getElementById('menu');
 
-// this is so the previous active tag doesn't remain once the next one changes and doesn't try to display on top of each other
-var removeAllActive = () => {
-    blogSingleAll  .forEach((n) => {
-        n.classList.remove("active");
+    // Add a click event listener to the hamburger icon
+    hamburger.addEventListener('click', () => {
+      // Toggle the 'hidden' class on the menu
+      menu.classList.toggle('hidden');
+
+      // (Optional) Toggle an 'active' class on the hamburger
+      // to change its appearance (e.g., turn into an 'X')
+      hamburger.classList.toggle('active');
     });
+  });
+
+
+// DATE & TIME
+
+function updateDateTime() {
+  let now = new Date();
+  let options = {
+    weekday: "long", year: "numeric", month: "long", 
+    day: "numeric", hour: "2-digit", minute: "2-digit", second: "2-digit"
+  };
+  document.getElementById("date-time").innerHTML = now.toLocaleString("en-US", options);
 }
 
-// function to change blog to current active aka the first blog-single and then work it's way through by adding 1
-var changeBlog = () => {
-    if(currentActive >= totalBlog - 1){
-        currentActive = 0;
-    } else {
-        currentActive+= 1;
-    }
+// update immediately
+updateDateTime();
+// update every second
+setInterval(updateDateTime, 1000);
 
-    removeAllActive();
-    blogSingleAll[currentActive].classList.add("active");
-};
+//SLIDESHOW
 
-setInterval(changeBlog, duration);
+let slideIndex = 0;
+autoShowSlides();
+
+function autoShowSlides() {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  
+  // Hide all slides
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  
+  // Increment index and reset if it goes beyond the last slide
+  slideIndex++;
+  if (slideIndex > slides.length) {
+    slideIndex = 1;
+  }
+  
+  // Display the current slide
+  slides[slideIndex - 1].style.display = "block";  
+  
+  // Call this function again after 5 seconds (5000 milliseconds)
+  setTimeout(autoShowSlides, 5000); 
+}

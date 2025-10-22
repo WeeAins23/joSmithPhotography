@@ -118,15 +118,18 @@ header .logo-header img{
 
 /* the container for the menu */
 .menu {
-    position: absolute;
-    top: 89px;
+    position: fixed;
+    top: 9vh;
     left: 0;
     width: 100%;
     background: #ddcdc6;
     color: #d6ad9a;
-    padding: 10px 0;
     text-align: center;
     z-index: 5;
+}
+
+.menu.hidden {
+  display: none;
 }
 
 /* the list for the menu */
@@ -143,8 +146,7 @@ header .logo-header img{
 
 /* the anchors in the menu */
 .menu ul li a {
-    color: #d6ad9a;
-    background-color: #fffafa;
+    color: #bf5f32;
     text-decoration: none;
     font-size: 18px;
 }
@@ -236,7 +238,7 @@ footer{
 .links-copyright-footer{
     display: flex;
     flex-direction: column;
-    width: 20%;
+    width: 100%;
 }
 
 /* copyright in the footer */
@@ -250,18 +252,69 @@ footer{
     padding: 10px;
 }
 
-/********* INDEX PAGE *********/
+#date-time{
+    padding: 20px;
+}
 
-.banner{
-    background-image: url(../media/banner.jpg);
-    height: 700px;
+/********* INDEX PAGE *********/
+.slideshow-container {
     width: 100%;
-    background-size: cover;
-    background-position: bottom;
     position: relative;
+    margin: auto;
+    height: 600px;
+    overflow: hidden;
+}
+
+.mySlides {
+    display: none;
+    height: 600px;
+    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#slide1 img {
+    object-position: 50% 80%;
+}
+
+#slide2 img {
+    object-position: 50% 50%;
+}
+
+#slide3 img {
+    object-position: 50% 75%;
+}
+
+/* Fading animation */
+
+.fade {
+    animation-name: fade;
+    animation-duration: 3.0s;
+}
+
+@keyframes fade {
+    from {opacity: .4}
+    to {opacity: 1}
+}
+
+/* Fading animation */
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: .4}
+    to {opacity: 1}
 }
 
 .about{
@@ -275,28 +328,28 @@ footer{
 
 .about-card{
     border-radius: 10px;
-    padding: 50px;
+    padding: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 60%;
+    width: 90%;
     margin: 20px;
-    flex-direction: row;
     background-color: #d6ad9a;
     opacity: 50%;
+    flex-direction: column;
 }
 
 .about-text{
     display: flex;
     flex-direction: column;
-    width: 60%;
+    width: 100%;
     margin: 20px;
 }
 
 .about-image{
     display: flex;
     flex-direction: column;
-    width: 40%;
+    width: 90%;
     place-items: center; /*centers the image*/
     align-items: center;
     justify-content: center;
@@ -315,7 +368,7 @@ footer{
 
 .home-links{
     width: 100%;
-    height: 350px;
+    height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -323,17 +376,23 @@ footer{
 }
 
 .links-card{
-    width: 70%;
+    width: 90%;
     height: 100%;
     padding: 20px;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
 }
 
 .links-card h1{
     color: #bf5f32;
+    width: 100%;
+    height: 17%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .links-card h1:hover{
@@ -343,10 +402,18 @@ footer{
 }
 
 .link-images{
-    width: 200px;
-    height: 200px;
+    width: 400px;
+    height: 100%;
     object-fit: cover;
     padding: 20px;
+}
+
+.link1, .link2, .link3, .link4{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-items: center;
+    align-items: center;
 }
 
 .link-image{
@@ -383,7 +450,6 @@ footer{
     cursor: pointer;
 }
 
-
 .link-text{
     display: flex;
     justify-content: center;
@@ -395,13 +461,15 @@ footer{
     padding: 20px;
     display: flex;
     flex-direction: column;
+    font-size: 1.5rem;
 }
 
 .contact{
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: row;
+    flex-direction: column;
+    width: 100%;
 }
 
 .map{
@@ -409,6 +477,11 @@ footer{
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    width: 100%;
+}
+
+.map iframe{
+    width: 430px;
 }
 
 .details{
@@ -421,6 +494,12 @@ footer{
     justify-content: center;
     height: max-content;
     overflow: hidden;
+    width: 100%;
+}
+
+.contact-form iframe{
+    width: 430px;
+    height: 1100px;
 }
 
 .contact-details a{
@@ -444,7 +523,8 @@ footer{
 
 .gallery-header h1{
     color: #bf5f32;
-    font-size: 5rem;
+    font-size: 3rem;
+    padding: 20px;
 }
 
 .gallery-links{
@@ -453,12 +533,13 @@ footer{
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: row;
+    flex-direction: column;
+    margin-bottom: 150px;
 }
 
 .gallery-link-images{
-    width: 350px;
-    height: 350px;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     padding: 20px;
 }
@@ -504,6 +585,11 @@ footer{
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+/* Instagram widget */
+.elfsight-app-bf4086c3-dd59-43a8-8967-f7f1d41975e8 {
+    height: 100%;
 }
 
 
@@ -606,6 +692,55 @@ footer{
         width: 30%;
     }
 
+    /* INDEX */
+    .about-card{
+        border-radius: 10px;
+        width: 60%;
+        flex-direction: row;
+    }
+
+    .about-text{
+        width: 60%;
+    }
+
+    .about-image{
+        width: 80%;
+    }
+
+    .links-card{
+        width: 70%;
+        flex-direction: row;
+    }
+
+    .links-card h1{
+        color: #bf5f32;
+        width: 100%;
+        height: 100%;
+    }
+
+    .link-images{
+        width: 100%;
+    }
+
+    /* GALLERY */
+    .gallery-header h1{
+        font-size: 3rem;
+    }
+
+    .gallery-link-images{
+        width: 350px;
+        height: 350px;
+    }
+
+    .gallery-links{
+        flex-direction: row;
+    }
+
+    /* CONTACT */
+    .contact{
+        flex-direction: row;
+    }
+
     /* directly towards the image element in the logo container */
     .logo-footer img{
         width: 60%;
@@ -634,4 +769,8 @@ footer{
     .copyright-footer{
         font-size: 80%;
     }
+
+    .links-copyright-footer{
+        width: 20%;
+}
 }
