@@ -402,7 +402,7 @@ footer{
 }
 
 .link-images{
-    width: 400px;
+    width: 200px;
     height: 100%;
     object-fit: cover;
     padding: 20px;
@@ -418,16 +418,17 @@ footer{
 
 .link-image{
     height: 200px;
+    width: 200px;
     overflow: hidden;
 }
 
 .link-image img {
-  transition: transform .5s ease;
+    transition: transform .5s ease;
 }
 
 .link-image:hover img {
-  transform: scale(1.5);
-  cursor: pointer;
+    transform: scale(1.5);
+    cursor: pointer;
 }
 
 .home-link-button{
@@ -716,10 +717,6 @@ footer{
         color: #bf5f32;
         width: 100%;
         height: 100%;
-    }
-
-    .link-images{
-        width: 100%;
     }
 
     /* GALLERY */
