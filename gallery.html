@@ -8,7 +8,7 @@
     <meta name="keywords" content="jo smith, photography, photos, events, weddings, ">
     <meta name="author" content="Ainsley Rae">
     <!-- Title of webpage displayed in tab -->
-    <title>Gallery</title>
+    <title>Jo Smith Photography | Photo Gallery</title>
     <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
     <!-- Link to css -->
     <link rel="stylesheet" href="css/mainStyles.css">
@@ -50,11 +50,21 @@
         </div>
 
         <!-- hamburger menu navigation -->
-        <nav class="menu hidden" id="menu">
+         <nav class="menu hidden" id="menu">
             <ul>
-                <li><a href="/index.html">HOME</a></li>
+                <li><a href="#home" class="active">HOME</a></li>
                 <li><hr></li>
-                <li><a href="#" class="active">GALLERY</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">GALLERIES
+                        <i class="fa fa-caret-down"></i>
+                    </a>
+                    <div class="dropdown-content">
+                    <a href="/weddings.html">Weddings</a>
+                    <a href="/nature.html">Nature</a>
+                    <a href="/headshots.html">Headshots</a>
+                    <a href="/events.html">Events</a>
+                    </div>
+                </div>
                 <li><hr></li>
                 <li><a href="/contact.html">CONTACT</a></li>
             </ul>
@@ -63,54 +73,56 @@
 
     
     <main>
-
-        <div class="gallery-header">
-            <h1>Gallery</h1>
-        </div>
-        <div class="gallery-links">
-            <div class="gallery-link1">
-                <div class="gallery-link-image">
-                    <img src="media/wedding14.jpg" alt="a bride and groom embracing on a hilltop in the Highlands" class="gallery-link-images" onclick="document.location='weddings.html'">
-                </div>
-                <div class="gallery-link-text">
-                    <button class="gallery-link-button" onclick="document.location='weddings.html'">Weddings</button>
-                </div>
-
+        <section>
+            <div class="gallery-header">
+                <h1>Gallery</h1>
             </div>
-            <div class="gallery-link2">
-                <div class="gallery-link-image">
-                    <img src="media/nature1.jpg" alt="centres on a pile of rocks surrounded by green hills and the sun setting in the distance" class="gallery-link-images" onclick="document.location='nature.html'">
+            <div class="gallery-links">
+                <div class="gallery-link1">
+                    <div class="gallery-link-image">
+                        <img src="media/wedding14.webp" alt="a bride and groom embracing on a hilltop in the Highlands" class="gallery-link-images" onclick="document.location='weddings.html'">
+                    </div>
+                    <div class="gallery-link-text">
+                        <button class="gallery-link-button" onclick="document.location='weddings.html'">Weddings</button>
+                    </div>
+
                 </div>
-                <div class="gallery-link-text">
-                    <button class="gallery-link-button" onclick="document.location='nature.html'">Nature</button>
+                <div class="gallery-link2">
+                    <div class="gallery-link-image">
+                        <img src="media/nature1.webp" alt="centres on a pile of rocks surrounded by green hills and the sun setting in the distance" class="gallery-link-images" onclick="document.location='nature.html'">
+                    </div>
+                    <div class="gallery-link-text">
+                        <button class="gallery-link-button" onclick="document.location='nature.html'">Nature</button>
+                    </div>
                 </div>
+                <div class="gallery-link3">
+                    <div class="gallery-link-image">
+                        <img src="media/headshot1.webp" alt="a lady with brunette hair wearing a red sweater, laughing and smiling at the camera" class="gallery-link-images" onclick="document.location='headshots.html'">
+
+                    </div>
+                    <div class="gallery-link-text">
+                        <button class="gallery-link-button" onclick="document.location='headshots.html'">Headshots</button>
+                        
+                    </div>
+                </div>
+                <div class="gallery-link4">
+                    <div class="gallery-link-image">
+                        <img src="media/events1.webp" alt="a birthday party with number 18 gold balloons and wine glasses" class="gallery-link-images" onclick="document.location='events.html'">
+
+                    </div>
+                    <div class="gallery-link-text">
+                        <button class="gallery-link-button" onclick="document.location='events.html'">Events</button>
+                    </div>
+                </div> 
             </div>
-            <div class="gallery-link3">
-                <div class="gallery-link-image">
-                    <img src="media/headshot1.jpg" alt="a lady with brunette hair wearing a red sweater, laughing and smiling at the camera" class="gallery-link-images" onclick="document.location='headshots.html'">
-
-                </div>
-                <div class="gallery-link-text">
-                    <button class="gallery-link-button" onclick="document.location='headshots.html'">Headshots</button>
-                    
-                </div>
-            </div>
-            <div class="gallery-link4">
-                <div class="gallery-link-image">
-                    <img src="media/events1.jpg" alt="a birthday party with number 18 gold balloons and wine glasses" class="gallery-link-images" onclick="document.location='events.html'">
-
-                </div>
-                <div class="gallery-link-text">
-                    <button class="gallery-link-button" onclick="document.location='events.html'">Events</button>
-                </div>
-            </div> 
-        </div>
-
-        <!-- Elfsight Instagram Feed | Untitled Instagram Feed -->
-        <script src="https://elfsightcdn.com/platform.js" async></script>
-        <div class="elfsight-app-bf4086c3-dd59-43a8-8967-f7f1d41975e8" data-elfsight-app-lazy></div>
-    
-        <div id="date-time"></div>
+            <!-- Elfsight Instagram Feed | Untitled Instagram Feed -->
+            <script src="https://elfsightcdn.com/platform.js" async></script>
+            <div class="elfsight-app-bf4086c3-dd59-43a8-8967-f7f1d41975e8" data-elfsight-app-lazy></div>
+        </section>
+        
+        </section>
+            <div id="date-time"></div>
+        </section>
 
     </main>
 

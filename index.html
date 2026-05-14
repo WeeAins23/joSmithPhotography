@@ -8,7 +8,7 @@
     <meta name="keywords" content="jo smith, photography, photos, events, weddings, ">
     <meta name="author" content="Ainsley Rae">
     <!-- Title of webpage displayed in tab -->
-    <title>Jo Smith Photography</title>
+    <title>Jo Smith Photography | Photographer based in Dundee</title>
     <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
     <!-- Link to css -->
     <link rel="stylesheet" href="css/mainStyles.css">
@@ -50,11 +50,21 @@
         </div>
 
         <!-- hamburger menu navigation -->
-        <nav class="menu hidden" id="menu">
+         <nav class="menu hidden" id="menu">
             <ul>
                 <li><a href="#home" class="active">HOME</a></li>
                 <li><hr></li>
-                <li><a href="/gallery.html">GALLERY</a></li>
+                <li class="dropdown">
+                    <a href="/gallery.html" class="dropbtn">GALLERIES
+                        <i class="fa fa-caret-down"></i>
+                    </a>
+                    <div class="dropdown-content">
+                    <a href="/weddings.html">Weddings</a>
+                    <a href="/nature.html">Nature</a>
+                    <a href="/headshots.html">Headshots</a>
+                    <a href="/events.html">Events</a>
+                    </div>
+                </div>
                 <li><hr></li>
                 <li><a href="/contact.html">CONTACT</a></li>
             </ul>
@@ -62,46 +72,55 @@
     </header>
     
     <main>
-        <div id="slide1" class="mySlides fade">
-            <img src="media/banner.jpg" alt="photography studio set up with lights and backdrop">
-        </div>
+        <!-- Hero slider on home page, with three images that fade in and out -->
+        <section class="hero-slider">
 
-        <div id="slide2" class="mySlides fade">
-            <img src="media/banner2.jpg" alt="two ducks in a loch surrounded by mountains">
-        </div>
+            <div class="hero-overlay">
+                <h1>Welcome to Jo Smith Photography</h1>
+                <p>Professional photography based in Dundee, Scotland.</p>
+                <button class="cta-button" onclick="document.location='/contact.html'">Book a Session</button>
+            </div>
 
-        <div id="slide3" class="mySlides fade">
-            <img src="media/banner3.jpg" alt="a bride and groom walking back down the aisle, their friends and family throwing confetti over them">
-        </div>
+            <div id="slide1" class="mySlides fade">
+                <img src="media/banner.webp" alt="photography studio set up with lights and backdrop">
+            </div>
+
+            <div id="slide2" class="mySlides fade">
+                <img src="media/banner2.webp" alt="two ducks in a loch surrounded by mountains">
+            </div>
+
+            <div id="slide3" class="mySlides fade">
+                <img src="media/banner3.webp" alt="a bride and groom walking back down the aisle, their friends and family throwing confetti over them">
+            </div>
+        </section>
 
 
 
-
-        <div class="about">
-            <div class="about-card">
-                <div class="about-text">
-                    <h1>Welcome to Jo Smith Photography</h1>
-                    <p>Hello, I'm Jo, and I'm a professional photographer based in Dundee. A lifelong resident of this vibrant city and a graduate of a local university, I've developed a deep appreciation for the natural beauty that surrounds us. My passion lies in nature photography, where I strive to capture the intricate details and breathtaking landscapes of Scotland.
-                    <br>
-                    <br>
-                    While nature is my specialty, I also apply my creative eye and technical skills to a wide range of subjects. From candid family portraits to dynamic event coverage, I believe that every moment holds a unique story waiting to be told.
-                    <br>
-                    <br>
-                    My goal is to provide a relaxed and enjoyable photography experience, delivering authentic, high-quality images that you will cherish for years to come. I'm dedicated to helping you tell your story, one photo at a time.</p>
-                </div>
-                <div class="about-image">
-                    <img src="/media/jo.jpg" alt="photographer called Jo Smith is observing a photograph she has taken on her camera" class="profile-photo">
+        <section>
+            <!--About section on home page, with a photo of Jo and a description of her and her work -->
+            <div class="about">
+                <div class="about-card">
+                    <div class="about-text">
+                        <h2>Hi, I’m Jo—a professional photographer in Dundee.</h2>
+                        <p>With a degree in photography and a lifelong connection to Scotland’s east coast, I specialize in capturing the natural beauty of our landscapes. Beyond nature, I bring that same creative eye to family portraits and event photography.
+                        <br>
+                        <br>
+                        My goal is to provide a relaxed experience and deliver authentic, high-quality images that tell your unique story.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="/media/jo.webp" alt="photographer called Jo Smith is observing a photograph she has taken on her camera" class="profile-photo">
+                    </div>
                 </div>
             </div>
-        </div>
+        </section>
 
         <!-- Links on home page to galleries -->
-        <div class="home-links">
+        <section class="home-links">
             <div class="links-card">
-                <h1>This is<br>what we<br>offer</h1>
+                <h1>This is<br>what I<br>offer</h1>
                 <div class="link1">
                     <div class="link-image">
-                        <img src="media/wedding14.jpg" alt="a bride and groom embracing on a hilltop in the Highlands" class="link-images" onclick="document.location='weddings.html'">
+                        <img src="media/wedding14.webp" alt="a bride and groom embracing on a hilltop in the Highlands" class="link-images" onclick="document.location='weddings.html'">
                     </div>
                     <div class="link-text">
                         <button class="home-link-button" onclick="document.location='weddings.html'">Weddings</button>
@@ -110,7 +129,7 @@
                 </div>
                 <div class="link2">
                     <div class="link-image">
-                        <img src="media/nature1.jpg" alt="centres on a pile of rocks surrounded by green hills and the sun setting in the distance" class="link-images" onclick="document.location='/nature.html'">
+                        <img src="media/nature1.webp" alt="centres on a pile of rocks surrounded by green hills and the sun setting in the distance" class="link-images" onclick="document.location='/nature.html'">
                     </div>
                     <div class="link-text">
                         <button class="home-link-button" onclick="document.location='nature.html'">Nature</button>
@@ -118,17 +137,17 @@
                 </div>
                 <div class="link3">
                     <div class="link-image">
-                        <img src="media/headshot1.jpg" alt="a lady with brunette hair wearing a red sweater, laughing and smiling at the camera" class="link-images" onclick="document.location='headshots.html'">
+                        <img src="media/headshot1.webp" alt="a lady with brunette hair wearing a red sweater, laughing and smiling at the camera" class="link-images" onclick="document.location='headshots.html'">
 
                     </div>
                     <div class="link-text">
                         <button class="home-link-button" onclick="document.location='headshots.html'">Headshots</button>
-                    
+                        
                     </div>
                 </div>
                 <div class="link4">
                     <div class="link-image">
-                        <img src="media/events1.jpg" alt="a birthday party with number 18 gold balloons and wine glasses" class="link-images" onclick="document.location='events.html'">
+                        <img src="media/events1.webp" alt="a birthday party with number 18 gold balloons and wine glasses" class="link-images" onclick="document.location='events.html'">
 
                     </div>
                     <div class="link-text">
@@ -136,10 +155,11 @@
                     </div>
                 </div> 
             </div>
-        </div>
+        </section>
 
-        <div id="date-time"></div>
-
+        <section>
+            <div id="date-time"> </div>
+        </section>
     </main>
 
     <!-- footer is consistent through all pages -->

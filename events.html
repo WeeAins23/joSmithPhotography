@@ -8,7 +8,7 @@
     <meta name="keywords" content="jo smith, photography, photos, events, birthday, christening, engagement, graduation">
     <meta name="author" content="Ainsley Rae">
     <!-- Title of webpage displayed in tab -->
-    <title>Events</title>
+    <title>Jo Smith Photography | Events</title>
     <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
     <!-- Link to css -->
     <link rel="stylesheet" href="css/mainStyles.css">
@@ -51,11 +51,21 @@
         </div>
 
         <!-- hamburger menu navigation -->
-        <nav class="menu hidden" id="menu">
+         <nav class="menu hidden" id="menu">
             <ul>
-                <li><a href="/index.html">HOME</a></li>
+                <li><a href="#home" class="active">HOME</a></li>
                 <li><hr></li>
-                <li><a href="/gallery.html">GALLERY</a></li>
+                <li class="dropdown">
+                    <a href="/gallery.html" class="dropbtn">GALLERIES
+                        <i class="fa fa-caret-down"></i>
+                    </a>
+                    <div class="dropdown-content">
+                    <a href="/weddings.html">Weddings</a>
+                    <a href="/nature.html">Nature</a>
+                    <a href="/headshots.html">Headshots</a>
+                    <a href="#">Events</a>
+                    </div>
+                </div>
                 <li><hr></li>
                 <li><a href="/contact.html">CONTACT</a></li>
             </ul>
@@ -63,7 +73,7 @@
     </header>
     
     <main>
-        <div class="gallery-container">
+        <section class="gallery-container">
             <h1>Events</h1>
             <!-- Gallery grid -->
             <div class="gallery">
@@ -163,7 +173,7 @@
                     </figure>
                 </a>
             </div>
-        </div>
+        </section>
 
         <!-- Button to direct back to gallery menu -->
         <button class="gallery-button" onclick="document.location='gallery.html'">
